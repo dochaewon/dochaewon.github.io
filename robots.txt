@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dochaewon.github.io/sitemap.xml
+Sitemap: https://dochaewon.github.io/harucut-support/sitemap.xml
